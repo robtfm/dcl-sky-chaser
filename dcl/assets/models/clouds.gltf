@@ -226,6 +226,14 @@
 			]
 		}
 	],
+	"materials":[
+		{
+			"name":"clouds",
+			"pbrMetallicRoughness":{
+				"metallicFactor":0
+			}
+		}
+	],
 	"meshes":[
 		{
 			"name":"Sphere.398",
@@ -236,7 +244,8 @@
 						"NORMAL":1,
 						"TEXCOORD_0":2
 					},
-					"indices":3
+					"indices":3,
+					"material":0
 				}
 			]
 		}
