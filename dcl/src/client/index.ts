@@ -34,6 +34,7 @@ import { BeaconManager } from './beaconManager'
 import { BoosterInput } from './boosterInput'
 import { ComboManager } from './comboManager'
 import { LocomotionController } from './locomotionController'
+import { PlayerPush } from './playerPush'
 import { isMobile } from '@dcl/sdk/platform'
 import { TouchscreenControls } from './touchscreenControls'
 
@@ -115,6 +116,7 @@ export function initClient() {
 
 
 		LocomotionController.init()
+		PlayerPush.init()
 		ComboManager.init()
 		SoundManager.init()
 		BoosterInput.init()

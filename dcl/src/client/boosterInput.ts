@@ -36,10 +36,10 @@ export namespace BoosterInput {
 			if (gameIsActive) {	
 				if (fuelLevel > 0 && !exhausted) {
 					ComponentStore.decreaseFuelValue(GameSettings.FUEL_DRAIN_RATE * dt)
-					LocomotionController.applyBoostForwardUp(64 * dt, -15)
+					LocomotionController.applyBoostForwardUp(64, dt, -15)
 				}
 			} else {
-				LocomotionController.applyBoostForwardUp(64 * dt, -15)
+				LocomotionController.applyBoostForwardUp(64, dt, -15)
 			}
 		}
 
