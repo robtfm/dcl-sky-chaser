@@ -2,7 +2,7 @@ import { AvatarLocomotionSettings, engine, PBAvatarLocomotionSettings, Transform
 import { Quaternion, Vector3 } from "@dcl/sdk/math";
 import { GameSettings } from "src/shared/settings";
 import { ClientEvents, eventBus } from "src/shared/utils/eventBus";
-import { PlayerPush } from "./playerPush";
+import { PlayerPush } from "src/client/playerPush";
 
 export namespace LocomotionController {
 

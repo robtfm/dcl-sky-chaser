@@ -2,8 +2,8 @@ import { ColliderLayer, engine, Entity, GltfContainer, Material, MeshCollider, M
 import { Color4, Quaternion, Vector3 } from "@dcl/sdk/math"
 import { GameSettings } from "src/shared/settings"
 import { ProjectileComponent } from "src/shared/components/projectile"
-import { sfx, SoundManager } from "../soundManager"
-import { PlayerPush } from "../playerPush"
+import { sfx, SoundManager } from "src/client/soundManager"
+import { PlayerPush } from "src/client/playerPush"
 import { ClientEvents, eventBus } from "src/shared/utils/eventBus"
 import { isMobile } from "@dcl/sdk/platform"
 
